@@ -124,7 +124,7 @@ The generated hash outputs were collected for the next stage.
 
 **Evidence:**
 
-![01-Hash-Analysis.png](Milestone-2-Data-Extraction/01-Hash-Analysis.png)
+![01-Hash-Analysis.png](Milestone-2-Data-Extraction01-Hash-Analysis.png)
 
 
 ### 2. Password Recovery Using Common Passwords
