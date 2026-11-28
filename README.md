@@ -1,11 +1,10 @@
 # Mediroza General Hospital – Penetration Testing Project
 
 **Internship:** Networkwalks  
-**Batch:** B083  
+**Batch:** B084  
 **Week:** 04  
 **Project Type:** Black-Box Penetration Testing  
-**Client:** Mediroza General Hospital  
-**Duration:** 5 Days  
+**Client:** Mediroza General Hospital   
 
 ---
 
@@ -358,7 +357,7 @@ This project improved my practical understanding of web application security, vu
 
 ## Disclaimer
 
-This project was completed as part of the Networkwalks Cyber Security Internship (Batch B083).
+This project was completed as part of the Networkwalks Cyber Security Internship (Batch B084).
 
 All testing activities were conducted within the authorized educational project scope.
 
@@ -370,5 +369,5 @@ This repository is intended for educational and portfolio purposes only. Confide
 
 **Internship:** Networkwalks  
 **Project:** Mediroza General Hospital – Penetration Testing  
-**Batch:** B083  
+**Batch:** B084  
 **Week:** 04
