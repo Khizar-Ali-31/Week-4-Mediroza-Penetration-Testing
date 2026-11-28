@@ -328,7 +328,7 @@ Actionable recommendations to help improve the application's security and preven
 
 The complete penetration testing report is available below:
 
-[Penetration-Testing-Report.pdf](Milestone-4-Penetration-Testing-Report/Penetration-Testing-Report.pdf)
+[Penetration-Testing-Report.pdf](Milestone-4-Penetration-Testing-ReportPenetration-Testing-Report.pdf)
 
 ---
 
